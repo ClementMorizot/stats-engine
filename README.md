@@ -2,6 +2,20 @@
 
 Small C program that reads a file containing integer values and computes basic statistics.
 
+## Current version v1.1
+
+Changelog:
+
+### v1.1 - CLI Support
+
+* Accept file path as command-line argument
+* Remove interactive input
+* Add usage help message
+* Split program into modular components : added parser and stats modules
+* Updated Makefile and README
+
+### v1.0 - Initial release
+
 ## Features
 
 * Reads integer values from a text file
@@ -21,6 +35,11 @@ Small C program that reads a file containing integer values and computes basic s
 stats-engine/
 ├── src/
 │   └── main.c
+│   └── parser.c
+│   └── stats.c
+├── include/
+│   └── parser.h
+│   └── stats.h
 ├── tests/
 │   └── input-test.txt
 ├── Makefile
@@ -33,14 +52,11 @@ make
 
 ## Run
 
-./stats-engine
-
-The program will ask for a file path.
+./stats-engine <file_path>
 
 Example:
 
-Please input path + file name:
-tests/input-test.txt
+./stats-engine test/input-test.txt
 
 ## Example Output
 
@@ -59,12 +75,6 @@ Average: 42.50
 * Avoids memory leaks
 
 ## Roadmap
-
-### v1.1 - CLI Support
-
-* Accept file path as command-line argument
-* Remove interactive input
-* Add usage help message
 
 ### v1.2 - Standard Deviation
 
