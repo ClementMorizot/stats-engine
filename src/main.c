@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <math.h>
 #include "parser.h"
 #include "stats.h"
 
@@ -32,6 +33,7 @@ int main(int argc, char *argv[])
         printf("Minimum value: %d\n", stats.min);
         printf("Maximum value: %d\n", stats.max);
         printf("Average: %.2f\n", compute_average(&stats));
+        printf("Standard Deviation: %.2f\n", compute_stddev(&stats));
     } else {
         printf("No valid data found\n");
     }

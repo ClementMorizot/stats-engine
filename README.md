@@ -6,6 +6,12 @@ Small C program that reads a file containing integer values and computes basic s
 
 Changelog:
 
+
+### v1.2 - Standard Deviation
+
+* Implement variance calculation
+* Compute standard deviation
+
 ### v1.1 - CLI Support
 
 * Accept file path as command-line argument
@@ -27,6 +33,7 @@ Changelog:
   * Minimum
   * Maximum
   * Average
+  * Standard deviation
 * Basic error handling (file access, memory, input validation)
 
 ## Project Structure
@@ -65,6 +72,7 @@ Number of values: 10
 Minimum value: 2
 Maximum value: 98
 Average: 42.50
+Standard Deviation: 1.12
 ```
 
 ## Technical Notes
@@ -75,12 +83,6 @@ Average: 42.50
 * Avoids memory leaks
 
 ## Roadmap
-
-### v1.2 - Standard Deviation
-
-* Implement variance calculation
-* Compute standard deviation
-* Improve numeric precision handling
 
 ### v2.0 - CSV Input Support
 
